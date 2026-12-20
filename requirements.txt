@@ -1,0 +1,5 @@
+﻿python-telegram-bot[job-queue]==21.6
+httpx
+edge-tts
+python-dotenv
+openai==1.54.0
